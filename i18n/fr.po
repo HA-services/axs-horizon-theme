@@ -1,0 +1,286 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 12:42+0000\n"
+"PO-Revision-Date: 2026-12-16 12:42+0000\n"
+"Last-Translator: AXSync <hunain@axsync.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Activities today"
+msgstr "Activités d'aujourd'hui"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Activity done"
+msgstr "Activité terminée"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Bills to pay"
+msgstr "Factures à payer"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Every section of the Home page is switched off."
+msgstr "Toutes les sections de la page d'accueil sont désactivées."
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Good afternoon"
+msgstr "Bon après-midi"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Good evening"
+msgstr "Bonsoir"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Good morning"
+msgstr "Bonjour"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Hidden:"
+msgstr "Masqués :"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Hide for everyone"
+msgstr "Masquer pour tous"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/xml/systray.xml:0
+#: code:addons/axs_horizon_theme/static/src/xml/systray.xml:0
+#: model:ir.actions.client,name:axs_horizon_theme.action_axh_home
+#: model:ir.ui.menu,name:axs_horizon_theme.menu_axh_home
+#, python-format
+msgid "Home"
+msgstr "Accueil"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/res_config_settings.py:0
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Home Shortcuts"
+msgstr "Raccourcis de l'accueil"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Key figures"
+msgstr "Chiffres clés"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Loading your workspace..."
+msgstr "Chargement de votre espace de travail..."
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Manage"
+msgstr "Gérer"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Mark as done"
+msgstr "Marquer comme fait"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "My activities"
+msgstr "Mes activités"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "My opportunities"
+msgstr "Mes opportunités"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "My quotations"
+msgstr "Mes devis"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "My tasks"
+msgstr "Mes tâches"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "No activity planned. Enjoy your day."
+msgstr "Aucune activité planifiée. Bonne journée."
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "No key figure for your apps and access rights."
+msgstr "Aucun chiffre clé pour vos applications et vos droits d'accès."
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "No shortcut yet. Click Manage to add the menus your team uses most."
+msgstr ""
+"Aucun raccourci pour l'instant. Cliquez sur Gérer pour ajouter les menus que"
+" votre équipe utilise le plus."
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Orders to invoice"
+msgstr "Commandes à facturer"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Overdue"
+msgstr "En retard"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Overdue activities"
+msgstr "Activités en retard"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Overdue invoices"
+msgstr "Factures en retard"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Planned"
+msgstr "Planifiée"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Planned this week"
+msgstr "Planifiées cette semaine"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Refresh"
+msgstr "Actualiser"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Requests for quotation"
+msgstr "Demandes de prix"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_home_shortcuts
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_home_shortcuts
+#, python-format
+msgid "Shortcuts"
+msgstr "Raccourcis"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "The Home page could not be loaded."
+msgstr "La page d'accueil n'a pas pu être chargée."
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Today"
+msgstr "Aujourd'hui"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Transfers ready"
+msgstr "Transferts prêts"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "View all"
+msgstr "Tout voir"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "due today"
+msgstr "dues aujourd'hui"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "overdue"
+msgstr "en retard"

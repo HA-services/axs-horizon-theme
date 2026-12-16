@@ -1,0 +1,1661 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* axs_horizon_theme
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 12:42+0000\n"
+"PO-Revision-Date: 2026-12-16 12:42+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/theme_import.py:0
+#, python-format
+msgid "%s settings imported. The page reloads to show the theme."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "<span class=\"o_form_label\">App Drawer Image</span>"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "<span class=\"o_form_label\">App Icons</span>"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "<span class=\"o_form_label\">Background Colour</span>"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "<span class=\"o_form_label\">Brand Name</span>"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "<span class=\"o_form_label\">Company Theme</span>"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "<span class=\"o_form_label\">Design</span>"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "<span class=\"o_form_label\">Export the Theme Settings</span>"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "<span class=\"o_form_label\">Image</span>"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "<span class=\"o_form_label\">Import Theme Settings</span>"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "<span class=\"o_form_label\">Sections</span>"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "<span class=\"o_form_label\">Shortcuts</span>"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "<span class=\"o_form_label\">Sidebar Image</span>"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "<span class=\"o_form_label\">Tagline</span>"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "<span class=\"o_form_label\">Welcome Image</span>"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "<span class=\"o_form_label\">Welcome Text</span>"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "<span class=\"o_form_label\">Who Can Customise</span>"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,help:axs_horizon_theme.field_axh_theme_import__file
+msgid "A file made with \"Export the theme settings\"."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_home_shortcut__active
+msgid "Active"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Activities today"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Activity done"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Add to favourites"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/xml/systray.xml:0
+#: code:addons/axs_horizon_theme/static/src/xml/systray.xml:0
+#, python-format
+msgid "All apps"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_drawer_image
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_drawer_image
+msgid "App Drawer Image"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.actions.act_window,name:axs_horizon_theme.action_axh_app_icons
+msgid "App Icons"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "App drawer"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Apply a theme file exported from this or another database"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Apps"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Back to the company theme."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Background image of the vertical menu"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Background image users can choose for the app drawer"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,help:axs_horizon_theme.field_res_company__axh_home_image
+#: model:ir.model.fields,help:axs_horizon_theme.field_res_config_settings__axh_home_image
+msgid "Background of the welcome section of the Home page."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid ""
+"Background of the welcome section. Without an image, the theme colours are "
+"used"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Bills to pay"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__color__blue
+msgid "Blue"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__icon__fa-bolt
+msgid "Bolt"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_brand_name
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_brand_name
+msgid "Brand Name"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+#, python-format
+msgid "Branding"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__icon__fa-briefcase
+msgid "Briefcase"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid ""
+"Buttons of the Home page, each for a menu, with an icon, a colour and the "
+"groups that see it"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "By category"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__icon__fa-calendar
+msgid "Calendar"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.view_axh_theme_import_form
+msgid "Cancel"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__icon__fa-shopping-cart
+msgid "Cart"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__res_company__axh_login_style__card
+msgid "Centred card"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Change app icons"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__icon__fa-line-chart
+msgid "Chart"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__icon__fa-comments
+msgid "Chat"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Chatter"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Chatter messages"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Checkboxes"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/theme_import.py:0
+#, python-format
+msgid "Choose a theme file to import."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Choose users..."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Close"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_home_shortcut__color
+msgid "Color"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Colour of the login page designs, as #RRGGBB"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Colour preset"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model,name:axs_horizon_theme.model_res_company
+msgid "Companies"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_home_shortcut__company_id
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_theme_import__company_id
+#, python-format
+msgid "Company"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Company image"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Company logo in the menu bar"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Company theme"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Company theme saved."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,help:axs_horizon_theme.field_res_company__axh_theme_prefs
+msgid "Company theme, stored as JSON."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model,name:axs_horizon_theme.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__icon__fa-address-book
+msgid "Contacts"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_home_shortcut__create_uid
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_theme_import__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_home_shortcut__create_date
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_theme_import__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Custom"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/xml/systray.xml:0
+#: code:addons/axs_horizon_theme/static/src/xml/systray.xml:0
+#, python-format
+msgid "Dark mode"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Debug mode"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Defaults for every user"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__icon__fa-truck
+msgid "Delivery"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Density"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Dialog size"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Dialogs and chatter"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_home_shortcut__display_name
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_theme_import__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__icon__fa-file-text-o
+msgid "Document"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid ""
+"Download the company theme, home and login settings as a file, to use them "
+"in another database. Images are not included"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Drawer colour"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__icon__fa-envelope
+msgid "Email"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/res_company.py:0
+#, python-format
+msgid "Enter the login background colour as #RRGGBB."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Every section of the Home page is switched off."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__res_company__axh_theme_access__all
+msgid "Every user"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Export"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Favourites"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_theme_import__filename
+msgid "File Name"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Font"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__res_company__axh_login_style__side
+msgid "Form left, image right"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Forms"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__res_company__axh_login_style__glass
+msgid "Frosted glass"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__res_company__axh_login_style__background
+msgid "Full background"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Full screen"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Good afternoon"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Good evening"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Good morning"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__color__green
+msgid "Green"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Greeting in the menu bar"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__color__grey
+msgid "Grey"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Group apps by category"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_home_shortcut__group_ids
+msgid "Groups"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model,name:axs_horizon_theme.model_ir_http
+msgid "HTTP Routing"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_home_hidden_metrics
+msgid "Hidden Key Figures"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Hidden:"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Hide for everyone"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/xml/systray.xml:0
+#: code:addons/axs_horizon_theme/static/src/xml/systray.xml:0
+#: model:ir.actions.client,name:axs_horizon_theme.action_axh_home
+#: model:ir.ui.menu,name:axs_horizon_theme.menu_axh_home
+#, python-format
+msgid "Home"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_home_image
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_home_image
+msgid "Home Image"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Home Page"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model,name:axs_horizon_theme.model_axh_home_shortcut
+msgid "Home Shortcut"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/res_config_settings.py:0
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Home Shortcuts"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_home_tagline
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_home_tagline
+msgid "Home Tagline"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Horizon Theme"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Horizontal"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_home_shortcut__id
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_theme_import__id
+msgid "ID"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_home_shortcut__icon
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.view_axh_app_icons_form
+msgid "Icon"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.view_axh_theme_import_form
+msgid "Import"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/res_config_settings.py:0
+#: model:ir.model,name:axs_horizon_theme.model_axh_theme_import
+#, python-format
+msgid "Import Theme Settings"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Import a theme file"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Import and Export"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Inputs"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_web_app_name
+msgid "Installable App Name"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_home_metrics
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_home_metrics
+msgid "Key Figures"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Key figures"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Language"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_home_shortcut____last_update
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_theme_import____last_update
+msgid "Last Modified on"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_home_shortcut__write_uid
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_theme_import__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_home_shortcut__write_date
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_theme_import__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Layout, colours, fonts and styles every user starts with"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Leave debug mode"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Light mode"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Lists"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Loading indicator"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Loading your workspace..."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Lock the sidebar open"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Log out"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_login_color
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_login_color
+msgid "Login Background Colour"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_login_image
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_login_image
+msgid "Login Image"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_login_style
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_login_style
+msgid "Login Page Design"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_login_tagline
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_login_tagline
+msgid "Login Tagline"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Login and Reset Password Pages"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Look of the login page"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Main colour"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Manage"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Manage shortcuts"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Mark as done"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: model:ir.model,name:axs_horizon_theme.model_ir_ui_menu
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_home_shortcut__menu_id
+#, python-format
+msgid "Menu"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,help:axs_horizon_theme.field_axh_home_shortcut__menu_id
+msgid ""
+"Menu opened by the shortcut. Users who cannot see the menu do not see the "
+"shortcut."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Menus"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__res_company__axh_login_style__minimal
+msgid "Minimal"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Motion"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__res_company__axh_login_style__gradient
+msgid "Moving gradient"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_home_activities
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_home_activities
+msgid "My Activities"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "My activities"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "My opportunities"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "My profile"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "My quotations"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "My tasks"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "My theme"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_home_shortcut__name
+msgid "Name"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,help:axs_horizon_theme.field_res_config_settings__axh_web_app_name
+msgid "Name of the app when Odoo is installed from the browser."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "No activity planned. Enjoy your day."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "No app or menu matches your search."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "No key figure for your apps and access rights."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "No shortcut yet. Click Manage to add the menus your team uses most."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__res_company__axh_theme_access__none
+msgid "Nobody (company theme only)"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__res_company__axh_login_style__default
+msgid "Odoo default"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/res_users.py:0
+#, python-format
+msgid "Only administrators can change the company theme."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Only administrators can choose the key figures."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/theme_import.py:0
+#, python-format
+msgid "Only administrators can import theme settings."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,help:axs_horizon_theme.field_axh_home_shortcut__group_ids
+msgid ""
+"Only members of these groups see the shortcut. Leave empty for every user."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,help:axs_horizon_theme.field_axh_home_shortcut__company_id
+msgid "Only shown in this company. Leave empty for every company."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Open the theme editor"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__color__orange
+msgid "Orange"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Orders to invoice"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Other"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Overdue"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Overdue activities"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Overdue invoices"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__icon__fa-credit-card
+msgid "Payment"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Personal"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_users__axh_theme_prefs
+msgid "Personal Theme"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,help:axs_horizon_theme.field_res_users__axh_theme_prefs
+msgid "Personal theme preferences, stored as JSON."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__color__pink
+msgid "Pink"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Planned"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Planned this week"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Pop-up animation"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.login_layout_axh_theme
+msgid "Powered by"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Profile"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__color__purple
+msgid "Purple"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/xml/systray.xml:0
+#: code:addons/axs_horizon_theme/static/src/xml/systray.xml:0
+#, python-format
+msgid "Quick settings"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Radio buttons"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__color__red
+msgid "Red"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Refresh"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Remove from favourites"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Replace the icon of any app with your own image"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,help:axs_horizon_theme.field_res_company__axh_brand_name
+#: model:ir.model.fields,help:axs_horizon_theme.field_res_config_settings__axh_brand_name
+msgid "Replaces \"Odoo\" in the browser tab title and on the login page."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Replaces Odoo in the browser tab and on the login page"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Requests for quotation"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.view_axh_app_icons_form
+msgid "Restore the original icon"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Save"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Search apps and menus"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Search apps and menus..."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__res_company__axh_theme_access__selected
+msgid "Selected users"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Separators"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_home_shortcut__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__icon__fa-cog
+msgid "Settings"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_home_shortcuts
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_home_shortcuts
+#, python-format
+msgid "Shortcuts"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Shown beside the form on the split and side designs"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Shown under the greeting in the welcome section"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,help:axs_horizon_theme.field_res_company__axh_home_tagline
+#: model:ir.model.fields,help:axs_horizon_theme.field_res_config_settings__axh_home_tagline
+msgid "Shown under the greeting on the Home page."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Sidebar"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_sidebar_image
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_sidebar_image
+msgid "Sidebar Image"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Size"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__res_company__axh_login_style__split
+msgid "Split with image"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.view_axh_app_icons_form
+msgid "Square images of at least 128 x 128 pixels give the best result."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__icon__fa-star
+msgid "Star"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Sticky header and totals"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__icon__fa-cubes
+msgid "Stock"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Striped rows"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Tabs"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__icon__fa-tasks
+msgid "Tasks"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__color__teal
+msgid "Teal"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields.selection,name:axs_horizon_theme.selection__axh_home_shortcut__icon__fa-users
+msgid "Team"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,help:axs_horizon_theme.field_res_company__axh_home_hidden_metrics
+msgid "Technical: keys of the key figures not shown."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Text"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "The Home page could not be loaded."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.view_axh_theme_import_form
+msgid ""
+"The company theme, the Home page and the login page settings of the file replace the\n"
+"                    current ones. Images are not part of the file. Unknown or invalid values are ignored."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/xml/systray.xml:0
+#: code:addons/axs_horizon_theme/static/src/xml/systray.xml:0
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+#, python-format
+msgid "Theme"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_axh_theme_import__file
+msgid "Theme File"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_theme_prefs
+msgid "Theme Preferences"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/theme_import.py:0
+#, python-format
+msgid "Theme imported"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Theme saved."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "This activity is not yours or no longer exists."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/theme_import.py:0
+#, python-format
+msgid "This file is not a valid theme file."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/res_company.py:0
+#, python-format
+msgid "This file is not an AXSync Horizon Theme export."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/res_users.py:0
+#, python-format
+msgid "This language is not installed."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Today"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Top bar"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Transfers ready"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Unknown key figure."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Unlock: collapse the sidebar"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Use the company theme"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "Used by the split, side, glass and full background designs"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model,name:axs_horizon_theme.model_res_users
+msgid "User"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_theme_user_ids
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_theme_user_ids
+msgid "Users Who Can Customise"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,help:axs_horizon_theme.field_res_company__axh_theme_access
+#: model:ir.model.fields,help:axs_horizon_theme.field_res_config_settings__axh_theme_access
+msgid ""
+"Users who may change the look for themselves. Dark mode, zoom, favourite "
+"apps, the sidebar state, dialog and chatter options are always personal. "
+"Administrators can always customise."
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid ""
+"Users who may change the look for themselves. Dark mode, zoom, favourites, "
+"dialog size and chatter options are always personal"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Vertical"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "View all"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_home_hero
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_home_hero
+msgid "Welcome Section"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid ""
+"What the Home page shows. Each user only sees the key figures and shortcuts "
+"that match his access rights"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_theme_access
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_theme_access
+msgid "Who Can Customise the Theme"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/res_users.py:0
+#, python-format
+msgid "Your company does not allow personal themes."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid ""
+"Your company sets the theme. You can still choose dark mode, zoom, the "
+"dialog size, the chatter and the other personal options."
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Zoom"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Zoom in"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Zoom out"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "due today"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "e.g. Acme ERP"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "e.g. Everything your team needs, in one place"
+msgstr ""
+
+#. module: axs_horizon_theme
+#: model_terms:ir.ui.view,arch_db:axs_horizon_theme.res_config_settings_view_form_axh_theme
+msgid "e.g. Have a productive day"
+msgstr ""
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "overdue"
+msgstr ""

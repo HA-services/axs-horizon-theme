@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_axh_home" model="ir.actions.client">
+        <field name="name">Home</field>
+        <field name="tag">axh_home</field>
+    </record>
+    <menuitem id="menu_axh_home" name="Home" action="action_axh_home" sequence="0"
+              web_icon="axs_horizon_theme,static/description/home_icon.png" groups="base.group_user"/>
+    <function model="axh.home.shortcut" name="_axh_create_defaults"/>
+</odoo>

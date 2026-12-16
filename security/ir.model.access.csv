@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_axh_home_shortcut_user,axh.home.shortcut user,model_axh_home_shortcut,base.group_user,1,0,0,0
+access_axh_home_shortcut_admin,axh.home.shortcut admin,model_axh_home_shortcut,base.group_system,1,1,1,1
+access_axh_theme_import_admin,axh.theme.import admin,model_axh_theme_import,base.group_system,1,1,1,1

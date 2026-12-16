@@ -1,0 +1,284 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 12:42+0000\n"
+"PO-Revision-Date: 2026-12-16 12:42+0000\n"
+"Last-Translator: AXSync <hunain@axsync.com>\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Activities today"
+msgstr "今日活动"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Activity done"
+msgstr "活动已完成"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Bills to pay"
+msgstr "待付账单"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Every section of the Home page is switched off."
+msgstr "首页的所有版块均已关闭。"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Good afternoon"
+msgstr "下午好"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Good evening"
+msgstr "晚上好"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Good morning"
+msgstr "早上好"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Hidden:"
+msgstr "已隐藏："
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Hide for everyone"
+msgstr "对所有人隐藏"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_horizon_theme/static/src/xml/systray.xml:0
+#: code:addons/axs_horizon_theme/static/src/xml/systray.xml:0
+#: model:ir.actions.client,name:axs_horizon_theme.action_axh_home
+#: model:ir.ui.menu,name:axs_horizon_theme.menu_axh_home
+#, python-format
+msgid "Home"
+msgstr "首页"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/res_config_settings.py:0
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Home Shortcuts"
+msgstr "首页快捷方式"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Key figures"
+msgstr "关键指标"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Loading your workspace..."
+msgstr "正在加载您的工作区..."
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Manage"
+msgstr "管理"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Mark as done"
+msgstr "标记为完成"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "My activities"
+msgstr "我的活动"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "My opportunities"
+msgstr "我的商机"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "My quotations"
+msgstr "我的报价单"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "My tasks"
+msgstr "我的任务"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "No activity planned. Enjoy your day."
+msgstr "没有计划的活动。祝您愉快。"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "No key figure for your apps and access rights."
+msgstr "没有适用于您的应用和权限的关键指标。"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "No shortcut yet. Click Manage to add the menus your team uses most."
+msgstr "还没有快捷方式。点击\"管理\"添加团队最常用的菜单。"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Orders to invoice"
+msgstr "待开票订单"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Overdue"
+msgstr "已逾期"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Overdue activities"
+msgstr "逾期活动"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Overdue invoices"
+msgstr "逾期发票"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Planned"
+msgstr "已计划"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Planned this week"
+msgstr "本周计划"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Refresh"
+msgstr "刷新"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Requests for quotation"
+msgstr "询价单"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_company__axh_home_shortcuts
+#: model:ir.model.fields,field_description:axs_horizon_theme.field_res_config_settings__axh_home_shortcuts
+#, python-format
+msgid "Shortcuts"
+msgstr "快捷方式"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "The Home page could not be loaded."
+msgstr "无法加载首页。"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "Today"
+msgstr "今天"
+
+#. module: axs_horizon_theme
+#. odoo-python
+#: code:addons/axs_horizon_theme/models/home.py:0
+#, python-format
+msgid "Transfers ready"
+msgstr "就绪的调拨"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "View all"
+msgstr "查看全部"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "due today"
+msgstr "今天到期"
+
+#. module: axs_horizon_theme
+#. odoo-javascript
+#: code:addons/axs_horizon_theme/static/src/js/home.js:0
+#, python-format
+msgid "overdue"
+msgstr "已逾期"
