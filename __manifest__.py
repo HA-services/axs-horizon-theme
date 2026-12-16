@@ -1,0 +1,45 @@
+{
+    'name': 'AXSync Horizon Theme',
+    'version': '16.0.1.0.0',
+    'summary': 'Backend theme with a Home workspace: welcome section, role-aware key figures, activities and '
+               'shortcuts, sidebar and top bar colours, 10 colour presets, dark mode, branded login and reset '
+               'password pages, theme import and export, personal dialog and chatter options',
+    'description': 'Horizon theme by AXSync.',
+    'category': 'Themes/Backend',
+    'author': 'AXSync',
+    'website': 'https://axsync.com',
+    'support': 'hunain@axsync.com',
+    'license': 'OPL-1',
+    'price': 45.0,
+    'currency': 'USD',
+    'depends': ['web', 'mail', 'base_setup'],
+    'data': [
+        'security/ir.model.access.csv',
+        'views/webclient_templates.xml',
+        'views/settings_views.xml',
+        'views/home_views.xml',
+        'data/theme_data.xml',
+    ],
+    'assets': {
+        'web.assets_backend': [
+            'axs_horizon_theme/static/src/scss/fonts.scss',
+            'axs_horizon_theme/static/src/scss/theme.scss',
+            'axs_horizon_theme/static/src/scss/styles.scss',
+            'axs_horizon_theme/static/src/scss/horizon.scss',
+            'axs_horizon_theme/static/src/scss/home.scss',
+            'axs_horizon_theme/static/src/scss/dark.scss',
+            'axs_horizon_theme/static/src/js/theme_core.js',
+            'axs_horizon_theme/static/src/js/theme_service.js',
+            'axs_horizon_theme/static/src/js/systray.js',
+            'axs_horizon_theme/static/src/js/home.js',
+            'axs_horizon_theme/static/src/xml/systray.xml',
+            'axs_horizon_theme/static/src/xml/home.xml',
+        ],
+        'web.assets_frontend': [
+            'axs_horizon_theme/static/src/scss/login.scss',
+        ],
+    },
+    'images': ['static/description/banner.png'],
+    'installable': True,
+    'application': True,
+}

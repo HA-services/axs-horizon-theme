@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- theme classes and colours applied before the web client starts, so the page does not flicker -->
+    <template id="webclient_bootstrap_axh_theme" inherit_id="web.webclient_bootstrap">
+        <xpath expr="//meta[@name='theme-color']" position="replace">
+            <t t-set="axh_head" t-value="request.env.user._axh_theme_head() if request and request.env.user._is_internal() else None"/>
+            <meta name="theme-color" t-att-content="axh_head['theme_color'] if axh_head else '#71639e'"/>
+            <script t-if="axh_head" type="text/javascript">
+                document.documentElement.className += " " + <t t-out="json.dumps(axh_head['classes'])"/>;
+                document.documentElement.setAttribute("style", <t t-out="json.dumps(axh_head['style'])"/>);
+            </script>
+        </xpath>
+    </template>
+
+    <template id="login_layout_axh_theme" inherit_id="web.login_layout">
+        <xpath expr="//div[hasclass('container')][hasclass('py-5')]" position="before">
+            <t t-set="axh_company" t-value="request.env.company.sudo()"/>
+            <t t-set="axh_login_style" t-value="axh_company.axh_login_style or 'card'"/>
+        </xpath>
+        <xpath expr="//div[hasclass('container')][hasclass('py-5')]" position="attributes">
+            <attribute name="t-attf-class">container py-5 #{('o_axh_login o_axh_login_%s' % axh_login_style) if axh_login_style != 'default' else ''}</attribute>
+            <attribute name="t-att-style">axh_company._axh_login_style_attr() if axh_login_style != 'default' else None</attribute>
+        </xpath>
+        <xpath expr="//div[hasclass('container')][hasclass('py-5')]/div[1]" position="before">
+            <div t-if="axh_login_style in ('split', 'side')" class="o_axh_login_aside">
+                <h2 t-out="axh_company.axh_brand_name or axh_company.name"/>
+                <p t-if="axh_company.axh_login_tagline" t-out="axh_company.axh_login_tagline"/>
+            </div>
+        </xpath>
+        <xpath expr="//a[contains(@href, 'utm_source=db')]" position="replace">
+            <span t-if="axh_company.axh_brand_name" class="o_axh_login_brand">Powered by <span t-out="axh_company.axh_brand_name"/></span>
+            <t t-else="">$0</t>
+        </xpath>
+    </template>
+</odoo>

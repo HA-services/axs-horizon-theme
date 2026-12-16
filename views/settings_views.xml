@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- app icons -->
+    <record id="view_axh_app_icons_kanban" model="ir.ui.view">
+        <field name="name">ir.ui.menu.axh.app.icons.kanban</field>
+        <field name="model">ir.ui.menu</field>
+        <field name="priority" eval="99"/>
+        <field name="arch" type="xml">
+            <kanban create="0" delete="0">
+                <field name="id"/>
+                <field name="name"/>
+                <templates>
+                    <t t-name="card">
+                        <div class="d-flex align-items-center gap-3">
+                            <field name="web_icon_data" widget="image" options="{'size': [48, 48]}"/>
+                            <field name="name" class="fw-bold"/>
+                        </div>
+                    </t><!-- /card -->
+                </templates>
+            </kanban>
+        </field>
+    </record>
+    <record id="view_axh_app_icons_form" model="ir.ui.view">
+        <field name="name">ir.ui.menu.axh.app.icons.form</field>
+        <field name="model">ir.ui.menu</field>
+        <field name="priority" eval="99"/>
+        <field name="arch" type="xml">
+            <form create="0" delete="0">
+                <header>
+                    <button name="action_axh_restore_icon" type="object" string="Restore the original icon"/>
+                </header>
+                <sheet>
+                    <group>
+                        <field name="name" readonly="1"/>
+                        <field name="web_icon" invisible="1"/>
+                        <field name="web_icon_data" widget="image" string="Icon" options="{'size': [96, 96]}"/>
+                    </group>
+                    <div class="text-muted">Square images of at least 128 x 128 pixels give the best result.</div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="action_axh_app_icons" model="ir.actions.act_window">
+        <field name="name">App Icons</field>
+        <field name="res_model">ir.ui.menu</field>
+        <field name="view_mode">kanban,form</field>
+        <field name="domain">[('parent_id', '=', False)]</field>
+        <field name="context">{'ir.ui.menu.full_list': True}</field>
+        <field name="view_ids" eval="[(5, 0, 0),
+            (0, 0, {'view_mode': 'kanban', 'view_id': ref('view_axh_app_icons_kanban')}),
+            (0, 0, {'view_mode': 'form', 'view_id': ref('view_axh_app_icons_form')})]"/>
+    </record>
+
+    <record id="res_config_settings_view_form_axh_theme" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.axh.theme</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="90"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[hasclass('settings')]" position="inside">
+                <div class="app_settings_block" data-string="Horizon Theme" string="Horizon Theme" data-key="axs_horizon_theme" groups="base.group_system">
+                    <h2>Theme</h2>
+<div class="row mt16 o_settings_container" name="axh_theme_main">
+                        <div class="col-12 col-lg-6 o_setting_box" id="axh_theme_editor"><div class="o_setting_right_pane"><span class="o_form_label">Company Theme</span><div class="text-muted">Layout, colours, fonts and styles every user starts with</div><div class="content-group"><div class="mt-2"><button name="action_axh_open_customizer" type="object" string="Open the theme editor" icon="fa-paint-brush" class="btn-link"/></div></div></div></div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axh_theme_access"><div class="o_setting_right_pane"><span class="o_form_label">Who Can Customise</span><div class="text-muted">Users who may change the look for themselves. Dark mode, zoom, favourites, dialog size and chatter options are always personal</div><div class="content-group"><div class="mt-2"><field name="axh_theme_access"/>
+                            <div class="mt-2" attrs="{'invisible': [('axh_theme_access', '!=', 'selected')]}">
+                                <field name="axh_theme_user_ids" widget="many2many_tags" placeholder="Choose users..." options="{'no_create': True}"/>
+                            </div></div></div></div></div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axh_theme_icons"><div class="o_setting_right_pane"><span class="o_form_label">App Icons</span><div class="text-muted">Replace the icon of any app with your own image</div><div class="content-group"><div class="mt-2"><button name="%(axs_horizon_theme.action_axh_app_icons)d" type="action" string="Change app icons" icon="fa-th" class="btn-link"/></div></div></div></div>
+                    </div>
+                    <h2>Home Page</h2>
+<div class="row mt16 o_settings_container" name="axh_theme_home">
+                        <div class="col-12 col-lg-6 o_setting_box" id="axh_home_sections"><div class="o_setting_right_pane"><span class="o_form_label">Sections</span><div class="text-muted">What the Home page shows. Each user only sees the key figures and shortcuts that match his access rights</div><div class="content-group"><div class="mt-2"><div class="mt-2 d-flex flex-column gap-1">
+                                <div><field name="axh_home_hero" class="w-auto"/><label for="axh_home_hero" class="o_light_label ms-2"/></div>
+                                <div><field name="axh_home_metrics" class="w-auto"/><label for="axh_home_metrics" class="o_light_label ms-2"/></div>
+                                <div><field name="axh_home_activities" class="w-auto"/><label for="axh_home_activities" class="o_light_label ms-2"/></div>
+                                <div><field name="axh_home_shortcuts" class="w-auto"/><label for="axh_home_shortcuts" class="o_light_label ms-2"/></div>
+                            </div></div></div></div></div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axh_home_shortcuts_list"><div class="o_setting_right_pane"><span class="o_form_label">Shortcuts</span><div class="text-muted">Buttons of the Home page, each for a menu, with an icon, a colour and the groups that see it</div><div class="content-group"><div class="mt-2"><button name="action_axh_shortcuts" type="object" string="Manage shortcuts" icon="fa-th-large" class="btn-link"/></div></div></div></div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axh_home_tagline"><div class="o_setting_right_pane"><span class="o_form_label">Welcome Text</span><div class="text-muted">Shown under the greeting in the welcome section</div><div class="content-group"><div class="mt-2"><field name="axh_home_tagline" placeholder="e.g. Have a productive day"/></div></div></div></div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axh_home_image"><div class="o_setting_right_pane"><span class="o_form_label">Welcome Image</span><div class="text-muted">Background of the welcome section. Without an image, the theme colours are used</div><div class="content-group"><div class="mt-2"><field name="axh_home_image" widget="image" class="o_axh_settings_image"/></div></div></div></div>
+                    </div>
+                    <h2>Branding</h2>
+<div class="row mt16 o_settings_container" name="axh_theme_branding">
+                        <div class="col-12 col-lg-6 o_setting_box" id="axh_brand_name"><div class="o_setting_right_pane"><span class="o_form_label">Brand Name</span><div class="text-muted">Replaces Odoo in the browser tab and on the login page</div><div class="content-group"><div class="mt-2"><field name="axh_brand_name" placeholder="e.g. Acme ERP"/></div></div></div></div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axh_drawer_image"><div class="o_setting_right_pane"><span class="o_form_label">App Drawer Image</span><div class="text-muted">Background image users can choose for the app drawer</div><div class="content-group"><div class="mt-2"><field name="axh_drawer_image" widget="image" class="o_axh_settings_image"/></div></div></div></div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axh_sidebar_image"><div class="o_setting_right_pane"><span class="o_form_label">Sidebar Image</span><div class="text-muted">Background image of the vertical menu</div><div class="content-group"><div class="mt-2"><field name="axh_sidebar_image" widget="image" class="o_axh_settings_image"/></div></div></div></div>
+                    </div>
+                    <h2>Login and Reset Password Pages</h2>
+<div class="row mt16 o_settings_container" name="axh_theme_login">
+                        <div class="col-12 col-lg-6 o_setting_box" id="axh_login_style"><div class="o_setting_right_pane"><span class="o_form_label">Design</span><div class="text-muted">Look of the login page</div><div class="content-group"><div class="mt-2"><field name="axh_login_style"/></div></div></div></div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axh_login_color"><div class="o_setting_right_pane"><span class="o_form_label">Background Colour</span><div class="text-muted">Colour of the login page designs, as #RRGGBB</div><div class="content-group"><div class="mt-2"><field name="axh_login_color" widget="color"/></div></div></div></div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axh_login_tagline"><div class="o_setting_right_pane"><span class="o_form_label">Tagline</span><div class="text-muted">Shown beside the form on the split and side designs</div><div class="content-group"><div class="mt-2"><field name="axh_login_tagline" placeholder="e.g. Everything your team needs, in one place"/></div></div></div></div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axh_login_image"><div class="o_setting_right_pane"><span class="o_form_label">Image</span><div class="text-muted">Used by the split, side, glass and full background designs</div><div class="content-group"><div class="mt-2"><field name="axh_login_image" widget="image" class="o_axh_settings_image"/></div></div></div></div>
+                    </div>
+                    <h2>Import and Export</h2>
+<div class="row mt16 o_settings_container" name="axh_theme_transfer">
+                        <div class="col-12 col-lg-6 o_setting_box" id="axh_export"><div class="o_setting_right_pane"><span class="o_form_label">Export the Theme Settings</span><div class="text-muted">Download the company theme, home and login settings as a file, to use them in another database. Images are not included</div><div class="content-group"><div class="mt-2"><button name="action_axh_export" type="object" string="Export" icon="fa-download" class="btn-link"/></div></div></div></div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axh_import"><div class="o_setting_right_pane"><span class="o_form_label">Import Theme Settings</span><div class="text-muted">Apply a theme file exported from this or another database</div><div class="content-group"><div class="mt-2"><button name="action_axh_import" type="object" string="Import a theme file" icon="fa-upload" class="btn-link"/></div></div></div></div>
+                    </div>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>
